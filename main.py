@@ -32,6 +32,9 @@ def main():
         updatable.update(dt)
         for spr in drawable:
             spr.draw(screen)
+        for a in asteroids:
+            if(a.collide(player)):
+                print("BOOM")
         dt = clock.tick(60) / 1000
         pygame.display.flip()
 
